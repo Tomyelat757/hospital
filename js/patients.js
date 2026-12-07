@@ -69,7 +69,7 @@ function renderPatients() {
     patients.forEach((patient, index) => {
         const patientRow = document.createElement('tr');
         patientRow.innerHTML = `
-         <td>${patient.name}</td>
+            <td>${patient.name}</td>
             <td>${patient.firstName}</td>
             <td>${patient.birthDate}</td>
             <td>${patient.sexe}</td>
@@ -78,9 +78,9 @@ function renderPatients() {
             <td>${patient.reason}</td>
             <td><strong>${patient.statut}</strong></td>
             <td>
-                <button class="btn-solid theme-success btn-sm" onclick="validerPatient(${index})">Valider</button>
-                <button onclick="refuserPatient(${index})">Refuser</button>
-                <button onclick="supprimerPatient(${index})">Supprimer</button>
+                <button class="btn-solid theme-success btn-sm" onclick="validerPatient(${index})"><i class="bi bi-check-circle"></i></button>
+                <button class="btn-solid theme-warning btn-sm" onclick="refuserPatient(${index})"><i class="bi bi-x-circle"></i></button>
+                <button class="btn-solid theme-danger btn-sm" onclick="supprimerPatient(${index})"><i class="bi bi-trash"></i></button>
             </td>
         `;
         patientsList.appendChild(patientRow);
